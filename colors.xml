@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#C2F0FF</color>
+    <color name="colorPrimaryDark">#a4d2e1</color>
+    <color name="colorAccent">#ec4899</color>
+    <color name="splash_background">#C2F0FF</color>
+    <color name="status_bar_color">#85BBE5</color>
+    <color name="loading_bar_color">#95D4EE</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

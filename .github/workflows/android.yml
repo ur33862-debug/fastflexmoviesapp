@@ -24,10 +24,11 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Fix Gradle Files & Build APK
+      - name: Find App & Build APK
         run: |
-          PROJECT_DIR=$(find . -name "settings.gradle*" -exec dirname {} \; | head -n 1)
-          echo "Found project in: $PROJECT_DIR"
+          APP_DIR=$(find . -path "*/app/build.gradle*" -exec dirname {} \; | head -n 1)
+          PROJECT_DIR=$(dirname "$APP_DIR")
+          echo "Building project in: $PROJECT_DIR"
           cd "$PROJECT_DIR"
 
           cat << 'EOF' > settings.gradle
